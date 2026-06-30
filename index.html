@@ -195,6 +195,49 @@
             margin-top: 10px;
             text-shadow: 0 0 10px rgba(0,255,136,0.1);
         }
+        @media (max-width: 768px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+                text-align: center;
+            }
+            
+            .header__a {
+                flex-direction: column;
+                gap: 15px;
+                width: 100%;
+            }
+        
+            .header__button {
+                width: 100%;
+                max-width: 260px;
+            }
+            .div__kartochki {
+                flex-direction: column;
+                align-items: center;
+                padding: 20px 10px;
+            }
+            .div__kartochki__podveska, 
+            .div__kartochki__diagnostika, 
+            .div__kartochki__maslo {
+                width: 100%;
+                max-width: 350px;
+            }
+            .pochemu {
+                flex-direction: column;
+                align-items: center;
+                gap: 20px;
+                padding: 10px;
+            }
+            .pochemu__perviy, .pochemu__vtoroy {
+                width: 100%;
+                max-width: 350px;
+            }
+            input {
+                width: 100%;
+                max-width: 320px;
+            }
+        }
     </style>
 </head>
 <body>
