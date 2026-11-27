@@ -1,0 +1,234 @@
+
+        body{
+            background-color: #111115;
+            font-family: sans-serif;
+            color: #f3f4f6;
+            margin: 0;
+            padding: 0;
+        }
+        .zagolovok{
+            background: linear-gradient(180deg, #1f1f2e 0%, #111115 100%);
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+            border-bottom: 1px solid #27273a;
+        }
+        header{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: #151522;
+            padding: 15px 20px;
+            border-bottom: 2px solid #7c3aed;
+        }
+        .div__kartochki{
+            display: flex;
+            justify-content: space-between;
+            gap: 20px;
+            padding: 40px 20px;
+            flex-wrap: wrap;
+        }
+        .div__kartochki__podveska, .div__kartochki__diagnostika, .div__kartochki__maslo {
+            background-color: #1f1f2e;
+            border-radius: 12px;
+            flex: 1;
+            min-width: 260px;
+            padding: 25px;
+            text-align: center;
+            border: 2px solid #27273a;
+            transition: all 0.4s ease;
+        }
+        .header__button{
+            font-weight: 700;
+            width: 110px;
+            height: 45px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #7c3aed;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        .header__button:hover {
+            background-color: #6d28d9;
+            transform: scale(1.05);
+            box-shadow: 0 0 15px rgba(124,58,237,0.4);
+        }
+        .header__nazvanie{
+            margin: 0;
+            background: linear-gradient(135deg, #a78bfa, #7c3aed);
+            padding: 10px 15px;
+            border-radius: 6px;
+            box-shadow: 0 4px 10px rgba(124,58,237,0.2);
+        }
+        footer{
+            display: flex;
+            justify-content: center;
+            padding: 30px;
+            color: #6b7280;
+            background-color: #09090b;
+            border-top: 1px solid #1f1f2e;
+            margin-top: 40px;
+        }
+        .header__a{
+            display: flex;
+            justify-content: space-between;
+            background-color: #7c3aed;
+            padding: 10px 20px;
+            text-align: center;
+            align-items: center;
+            gap: 30px;
+            border-radius: 6px;
+        }
+        .header__a a, .header__a a:visited {
+            color: white !important;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 18px;
+            transition: opacity 0.2s;
+        }
+        .header__a a:hover {
+            opacity: 0.8;
+        }
+        .pochemu{
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            padding: 30px;
+            flex-wrap: wrap;
+        }
+        .pochemu__perviy, .pochemu__vtoroy{
+            display: flex;
+            align-items: center;
+            background-color: #1f1f2e;
+            border: 1px solid #27273a;
+            border-radius: 12px;
+            gap: 15px;
+            padding: 20px;
+            width: 340px;
+        }
+        .pochemu__perviy h1, .pochemu__vtoroy h1 {
+            font-size: 45px;
+            margin: 0;
+            color: #7c3aed;
+            font-weight: 800;
+        }
+        .pochemu__perviy div, .pochemu__vtoroy div {
+            text-align: left;
+        }
+        .pochemu__perviy h1 + div h1, .pochemu__vtoroy h1 + div h1 {
+            font-size: 20px;
+            margin: 0 0 5px 0;
+            color: white;
+        }
+        .pochemu__perviy p, .pochemu__vtoroy p {
+            margin: 0;
+            color: #9ca3af;
+            font-size: 14px;
+        }
+        .pochemu__mi{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #7c3aed;
+            padding: 12px;
+            margin: 40px 0 0 0;
+            font-size: 28px;
+        }
+        .form-container {
+            text-align: center;
+            padding: 50px 20px;
+            background-color: #151522;
+            border-radius: 16px;
+            max-width: 700px;
+            margin: 40px auto;
+            border: 1px solid #27273a;
+        }
+        input{
+            border-radius: 8px;
+            height: 45px;
+            margin: 10px;
+            padding: 0 15px;
+            font-size: 16px;
+            border: 2px solid #27273a;
+            background-color: #111115;
+            color: white;
+            outline: none;
+            width: 260px;
+            transition: 0.3s;
+        }
+        input:focus {
+            border-color: #7c3aed;
+        }
+        .button__send{
+            border-radius: 8px;
+            width: 230px;
+            height: 48px;
+            font-size: 18px;
+            background-color: #7c3aed;
+            color: white;
+            border: none;
+            cursor: pointer;
+            font-weight: bold;
+            margin-top: 15px;
+            transition: 0.3s;
+        }
+        .button__send:hover {
+            background-color: #00ff88;
+            color: #111115;
+            box-shadow: 0 0 20px rgba(0,255,136,0.4);
+        }
+        .price-text {
+            color: #00ff88 !important;
+            font-weight: bold;
+            font-size: 22px;
+            margin-top: 10px;
+            text-shadow: 0 0 10px rgba(0,255,136,0.1);
+        }
+        @media (max-width: 768px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+                text-align: center;
+            }
+            
+            .header__a {
+                flex-direction: column;
+                gap: 15px;
+                width: 100%;
+                max-width: 260px;
+            }
+        
+            .header__button {
+                width: 100%;
+                max-width: 260px;
+            }
+            .div__kartochki {
+                flex-direction: column;
+                align-items: center;
+                padding: 20px 10px;
+            }
+            .div__kartochki__podveska, 
+            .div__kartochki__diagnostika, 
+            .div__kartochki__maslo {
+                width: 100%;
+                max-width: 350px;
+            }
+            .pochemu {
+                flex-direction: column;
+                align-items: center;
+                gap: 20px;
+                padding: 10px;
+            }
+            .pochemu__perviy, .pochemu__vtoroy {
+                width: 100%;
+                max-width: 350px;
+            }
+            input {
+                width: 100%;
+                max-width: 320px;
+            }
+        }
